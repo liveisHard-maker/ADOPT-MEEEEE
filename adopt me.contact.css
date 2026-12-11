@@ -101,10 +101,14 @@ li{
     flex-direction: column;
 }
 
+
 .group_form label{
     font-weight: bold;
     margin-bottom: 10px;
 }
+
+/*pour que les inputs soit plus grand et visible*/
+
 
 .group_form input, .group_form select, .group_form textarea{
     padding: 10px;
@@ -112,6 +116,9 @@ li{
     border-radius: 10px;
     font-size: 15px;
 }
+
+/*pour enlever le contour quand on clique a l'intéerieur */
+
 
 .group_form input:focus,.group_form select:focus, .group_form textarea:focus{
     outline: none;
